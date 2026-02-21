@@ -7,6 +7,7 @@ A collection of [Model Context Protocol (MCP)](https://modelcontextprotocol.io) 
 | Server | Description |
 |--------|-------------|
 | [Calculator-MCP](./Calculator-MCP) | A comprehensive calculator with 11 mathematical tools — basic arithmetic, advanced operations, and statistics |
+| [Weather-MCP](./Weather-MCP) | Real-time weather and forecasts for any city worldwide, powered by Open-Meteo (no API key required) |
 
 ## What is MCP?
 
